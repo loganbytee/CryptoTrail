@@ -1,0 +1,16 @@
+# IDE and editor caches
+.vscode/
+.DS_Store
+
+# Build artifacts
+dist/
+
+# Node dependencies
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Project guidance
+AGENTS.md

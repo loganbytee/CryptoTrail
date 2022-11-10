@@ -1,0 +1,10 @@
+{
+  "journalDir": "entries",
+  "metadataDir": "data/entries",
+  "digestScript": "scripts/generate-digest.ts",
+  "reminders": [
+    "log every evening",
+    "tag crypto notes with #web3",
+    "review summaries on Sundays"
+  ]
+}

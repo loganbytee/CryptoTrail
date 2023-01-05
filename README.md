@@ -22,6 +22,12 @@ TrailSync is an intentionally imperfect solo project that blends a personal acti
 ## Running locally
 This is a doc-only snapshot; the scripts will stay illustrative and are not actively run yet.
 
+## Tooling sketches
+- `scripts/create-entry.ts` can scaffold a markdown entry and stay super light on dependencies.
+- `scripts/generate-digest.ts` and `scripts/list-entries.ts` show how metadata can be collected and sorted for summaries.
+- `scripts/tag-mapper.ts` is an experiment to surface the Web3 or habit tags that appear most often.
+- `data/entries` plus `data/web3-snapshot.json` house the small fixtures that the helpers consume.
+
 ## Next steps
 - sketch out the directory layout for `entries`, `scripts`, and `data` holdings
 - start modeling a simple recorder script that outputs digested journal pieces
